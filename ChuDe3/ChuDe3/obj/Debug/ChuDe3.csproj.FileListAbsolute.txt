@@ -1,0 +1,11 @@
+D:\LAB\ChuDe3\ChuDe3\bin\Debug\ChuDe3.exe.config
+D:\LAB\ChuDe3\ChuDe3\bin\Debug\ChuDe3.exe
+D:\LAB\ChuDe3\ChuDe3\bin\Debug\ChuDe3.pdb
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.csproj.AssemblyReference.cache
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.csproj.SuggestedBindingRedirects.cache
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.formChinh.resources
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.Properties.Resources.resources
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.csproj.GenerateResource.cache
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.csproj.CoreCompileInputs.cache
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.exe
+D:\LAB\ChuDe3\ChuDe3\obj\Debug\ChuDe3.pdb

@@ -1,0 +1,11 @@
+Z:\De1\2111906\2111906\bin\Debug\2111906.exe.config
+Z:\De1\2111906\2111906\bin\Debug\2111906.exe
+Z:\De1\2111906\2111906\bin\Debug\2111906.pdb
+Z:\De1\2111906\2111906\obj\Debug\2111906.csproj.AssemblyReference.cache
+Z:\De1\2111906\2111906\obj\Debug\_2111906.Form1.resources
+Z:\De1\2111906\2111906\obj\Debug\_2111906.Properties.Resources.resources
+Z:\De1\2111906\2111906\obj\Debug\2111906.csproj.GenerateResource.cache
+Z:\De1\2111906\2111906\obj\Debug\2111906.csproj.CoreCompileInputs.cache
+Z:\De1\2111906\2111906\obj\Debug\2111906.exe
+Z:\De1\2111906\2111906\obj\Debug\2111906.pdb
+Z:\De1\2111906\2111906\obj\Debug\_2111906.QuanLyBanHang.resources
